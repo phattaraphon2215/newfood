@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl =
     process.env.NEXT_PUBLIC_SITE_URL ||
-    "https://82182259a4baa4.app.lhr.life";
+    "https://newfood-film.vercel.app";
 
   return [
     {
